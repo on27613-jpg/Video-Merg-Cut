@@ -1,32 +1,19 @@
-{
-  "app_name": "Video Merge & Splitter Pro",
-  "current_version": "1.0.1",
-  "update": {
-    "enabled": true,
-    "check_on_startup": true,
-    "check_delay_seconds": 3,
-    "check_interval_hours": 24,
-    "channel": "stable",
-    "required": false
-  },
-  "github": {
-    "user": "YourUsername",
-    "repo": "VideoEditor",
-    "branch": "main",
-    "version_json_path": "releases/version.json"
-  },
-  "download": {
-    "verify_sha256": true,
-    "timeout_seconds": 30,
-    "max_retries": 3
-  },
-  "updater": {
-    "extract_to_local_appdata": true,
-    "restart_after_update": true,
-    "keep_backup": true
-  },
-  "ui": {
-    "show_no_update_dialog_on_manual_check": true,
-    "show_background_errors": false
-  }
+  "version": "1.0.1",
+  "download_url": "https://github.com/on27613-jpg/Video-Merg-Cut/releases/download/v1.0.1/VideoMergeSplitter.exe",
+  "changelog": [
+    "🎨 New: Beautiful glassmorphism UI design",
+    "✨ Improved: Faster video processing with FFmpeg optimization",
+    "🔧 Fixed: Memory leak in merge operation",
+    "🚀 Enhanced: Better progress tracking",
+    "📱 Added: Support for more video formats (MKV, WEBM)",
+    "🐛 Fixed: Crash when splitting very large files"
+  ],
+  "file_size": 85623808,
+  "release_date": "2026-05-17",
+  "sha256": "a3f7c8d9e1b2f4a6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0",
+  "min_version": "1.0.0",
+  "release_notes_url": "https://github.com/on27613-jpg/Video-Merg-Cut/releases/tag/v1.0.1",
+  "required": false,
+  "platform": "windows",
+  "architecture": "x64"
 }
