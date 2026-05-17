@@ -1,0 +1,32 @@
+{
+  "app_name": "Video Merge & Splitter Pro",
+  "current_version": "1.0.0",
+  "update": {
+    "enabled": true,
+    "check_on_startup": true,
+    "check_delay_seconds": 3,
+    "check_interval_hours": 24,
+    "channel": "stable",
+    "required": false
+  },
+  "github": {
+    "user": "YourUsername",
+    "repo": "VideoEditor",
+    "branch": "main",
+    "version_json_path": "releases/version.json"
+  },
+  "download": {
+    "verify_sha256": true,
+    "timeout_seconds": 30,
+    "max_retries": 3
+  },
+  "updater": {
+    "extract_to_local_appdata": true,
+    "restart_after_update": true,
+    "keep_backup": true
+  },
+  "ui": {
+    "show_no_update_dialog_on_manual_check": true,
+    "show_background_errors": false
+  }
+}
